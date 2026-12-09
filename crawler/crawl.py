@@ -271,24 +271,32 @@ def src_ats():
 
 
 def src_jsearch():
-    """Google for Jobs via JSearch: covers LinkedIn, Indeed, ZipRecruiter, Glassdoor and more."""
+    """Google for Jobs via JSearch: covers LinkedIn, Indeed, ZipRecruiter, Glassdoor and more.
+
+    The free plan has a small monthly quota, so each run spends only its share
+    (jsearch_calls_per_month / 60 runs) and rotates through the query x location
+    combos, covering all of them every few days."""
     key = os.environ.get("JSEARCH_API_KEY")
     if not key:
         return None
+    combos = [(q, loc) for q in CFG["jsearch_queries"] for loc in CFG["jsearch_locations"]]
+    per_run = max(1, CFG.get("jsearch_calls_per_month", 180) // 60)
+    run_no = int(NOW.timestamp() // (12 * 3600))
+    picks = [combos[(run_no * per_run + i) % len(combos)] for i in range(min(per_run, len(combos)))]
     out = []
-    for q in CFG["jsearch_queries"]:
-        for loc in CFG["jsearch_locations"]:
-            u = "https://jsearch.p.rapidapi.com/search?" + urllib.parse.urlencode(
-                {"query": f"{q} in {loc}", "page": 1, "num_pages": 1, "date_posted": "week", "country": "us"})
-            d = fjson(u, headers={"X-RapidAPI-Key": key, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"})
-            for j in d.get("data", []):
-                loc_s = ", ".join(x for x in (j.get("job_city"), j.get("job_state")) if x) or j.get("job_country", "")
-                sal = ""
-                if j.get("job_min_salary") and j.get("job_max_salary"):
-                    sal = f"${int(j['job_min_salary']):,}–${int(j['job_max_salary']):,}"
-                out.append(job(j["job_title"], j.get("employer_name"), loc_s + (" · Remote" if j.get("job_is_remote") else ""),
-                               j.get("job_apply_link"), j.get("job_publisher") or "Google Jobs",
-                               j.get("job_posted_at_datetime_utc"), sal, j.get("job_is_remote"), j.get("job_description")))
+    for q, loc in picks:
+        print(f"  jsearch: '{q}' in {loc}", file=sys.stderr)
+        u = "https://jsearch.p.rapidapi.com/search?" + urllib.parse.urlencode(
+            {"query": f"{q} in {loc}", "page": 1, "num_pages": 1, "date_posted": "week", "country": "us"})
+        d = fjson(u, headers={"X-RapidAPI-Key": key, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"})
+        for j in d.get("data", []):
+            loc_s = ", ".join(x for x in (j.get("job_city"), j.get("job_state")) if x) or j.get("job_country", "")
+            sal = ""
+            if j.get("job_min_salary") and j.get("job_max_salary"):
+                sal = f"${int(j['job_min_salary']):,}–${int(j['job_max_salary']):,}"
+            out.append(job(j["job_title"], j.get("employer_name"), loc_s + (" · Remote" if j.get("job_is_remote") else ""),
+                           j.get("job_apply_link"), j.get("job_publisher") or "Google Jobs",
+                           j.get("job_posted_at_datetime_utc"), sal, j.get("job_is_remote"), j.get("job_description")))
     return out
 
 
