@@ -289,7 +289,7 @@ def src_jsearch():
         params = urllib.parse.urlencode(
             {"query": f"{q} in {loc}", "page": 1, "num_pages": 1, "date_posted": "week", "country": "us"})
         d, last_err = None, None
-        for path in ("search", "search-v2"):  # RapidAPI has served JSearch under both paths
+        for path in ("search-v2", "search"):  # RapidAPI has served JSearch under both paths
             try:
                 d = fjson(f"https://jsearch.p.rapidapi.com/{path}?{params}",
                           headers={"X-RapidAPI-Key": key, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"})
@@ -305,14 +305,23 @@ def src_jsearch():
         data = d.get("data", [])
         if isinstance(data, dict):  # v2 nests results
             data = data.get("jobs") or data.get("data") or []
+        if data:
+            print(f"  jsearch fields: {sorted(data[0].keys())[:40]}", file=sys.stderr)
         for j in data:
-            loc_s = ", ".join(x for x in (j.get("job_city"), j.get("job_state")) if x) or j.get("job_country", "")
+            g = lambda *ks: next((j.get(k) for k in ks if j.get(k) not in (None, "")), "")
+            title = g("job_title", "title")
+            if not title:
+                continue
+            loc_s = ", ".join(x for x in (g("job_city", "city"), g("job_state", "state")) if x) or g("job_location", "location", "job_country") or ""
+            remote = bool(g("job_is_remote", "is_remote"))
             sal = ""
-            if j.get("job_min_salary") and j.get("job_max_salary"):
-                sal = f"${int(j['job_min_salary']):,}–${int(j['job_max_salary']):,}"
-            out.append(job(j["job_title"], j.get("employer_name"), loc_s + (" · Remote" if j.get("job_is_remote") else ""),
-                           j.get("job_apply_link"), j.get("job_publisher") or "Google Jobs",
-                           j.get("job_posted_at_datetime_utc"), sal, j.get("job_is_remote"), j.get("job_description")))
+            lo, hi = g("job_min_salary", "min_salary"), g("job_max_salary", "max_salary")
+            if lo and hi:
+                sal = f"${int(lo):,}–${int(hi):,}"
+            out.append(job(title, g("employer_name", "company_name", "company"), str(loc_s) + (" · Remote" if remote else ""),
+                           g("job_apply_link", "apply_link", "job_google_link", "url"), g("job_publisher", "publisher") or "Google Jobs",
+                           g("job_posted_at_datetime_utc", "posted_at_datetime_utc", "job_posted_at_timestamp"), sal, remote,
+                           g("job_description", "description")))
     return out
 
 
