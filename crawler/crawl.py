@@ -222,25 +222,34 @@ def src_workday():
     return out
 
 
-def _one_greenhouse(slug):
+def _split(entry):
+    """Config entries are "slug" or "slug|Display Name"."""
+    slug, _, name = entry.partition("|")
+    return slug, name or None
+
+
+def _one_greenhouse(entry):
+    slug, label = _split(entry)
     d = fjson(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs")
     name = d.get("meta", {}).get("name") if isinstance(d.get("meta"), dict) else None
-    return [job(j["title"], name or slug.title(), (j.get("location") or {}).get("name", ""), j["absolute_url"],
+    return [job(j["title"], label or name or slug.title(), (j.get("location") or {}).get("name", ""), j["absolute_url"],
                 "Greenhouse", j.get("first_published") or j.get("updated_at")) for j in d.get("jobs", [])]
 
 
-def _one_lever(slug):
+def _one_lever(entry):
+    slug, label = _split(entry)
     d = fjson(f"https://api.lever.co/v0/postings/{slug}?mode=json")
-    return [job(j["text"], slug.title(), (j.get("categories") or {}).get("location", ""), j["hostedUrl"], "Lever",
+    return [job(j["text"], label or slug.split(".")[0].title(), (j.get("categories") or {}).get("location", ""), j["hostedUrl"], "Lever",
                 j.get("createdAt"), "", (j.get("workplaceType") == "remote")) for j in d]
 
 
-def _one_ashby(slug):
+def _one_ashby(entry):
+    slug, label = _split(entry)
     d = fjson(f"https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true")
     out = []
     for j in d.get("jobs", []):
         sal = (j.get("compensation") or {}).get("compensationTierSummary") or ""
-        out.append(job(j["title"], d.get("organizationName") or slug.title(), j.get("location", ""), j["jobUrl"],
+        out.append(job(j["title"], label or d.get("organizationName") or slug.title(), j.get("location", ""), j["jobUrl"],
                        "Ashby", j.get("publishedAt"), sal,
                        j.get("isRemote") and (j.get("workplaceType") or "Remote") == "Remote"))
     return out
@@ -305,7 +314,7 @@ def src_adzuna():
     return out
 
 
-SOURCES = {"Y Combinator": src_yc, "Company boards (Greenhouse/Lever/Ashby)": src_ats, "Workday (Nike, Columbia, Intel)": src_workday,
+SOURCES = {"Y Combinator": src_yc, "Company boards (Greenhouse/Lever/Ashby)": src_ats, "Workday (Nike, Columbia, Portland employers)": src_workday,
            "Remotive": src_remotive, "Remote OK": src_remoteok, "Himalayas": src_himalayas, "Jobicy": src_jobicy,
            "Working Nomads": src_workingnomads, "We Work Remotely": src_weworkremotely,
            "Arbeitnow": src_arbeitnow, "JSearch (LinkedIn/Indeed/ZipRecruiter/Glassdoor)": src_jsearch, "Adzuna": src_adzuna}
@@ -354,7 +363,7 @@ def keep(j):
             return None
         if not ENTRY.search(t):
             # generic marketing title with no level signal: keep only "specialist"/"coordinator"-style ICs
-            if not re.search(r"specialist|strategist|coordinator|associate|assistant|analyst|creator|writer", t, re.I):
+            if not re.search(r"specialist|strategist|coordinator|associate|assistant|analyst|creator|writer|generalist", t, re.I):
                 return None
     elif SENIOR.search(t) and not re.search(r"associate|coordinator|assistant", t, re.I):
         return None
