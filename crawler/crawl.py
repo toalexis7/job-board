@@ -286,10 +286,26 @@ def src_jsearch():
     out = []
     for q, loc in picks:
         print(f"  jsearch: '{q}' in {loc}", file=sys.stderr)
-        u = "https://jsearch.p.rapidapi.com/search?" + urllib.parse.urlencode(
+        params = urllib.parse.urlencode(
             {"query": f"{q} in {loc}", "page": 1, "num_pages": 1, "date_posted": "week", "country": "us"})
-        d = fjson(u, headers={"X-RapidAPI-Key": key, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"})
-        for j in d.get("data", []):
+        d, last_err = None, None
+        for path in ("search", "search-v2"):  # RapidAPI has served JSearch under both paths
+            try:
+                d = fjson(f"https://jsearch.p.rapidapi.com/{path}?{params}",
+                          headers={"X-RapidAPI-Key": key, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"})
+                break
+            except urllib.error.HTTPError as e:
+                body = e.read()[:200].decode("utf-8", "replace")
+                last_err = f"{path}: HTTP {e.code} {body}"
+                print(f"  jsearch {last_err}", file=sys.stderr)
+                if e.code != 404:
+                    break
+        if d is None:
+            raise RuntimeError(last_err)
+        data = d.get("data", [])
+        if isinstance(data, dict):  # v2 nests results
+            data = data.get("jobs") or data.get("data") or []
+        for j in data:
             loc_s = ", ".join(x for x in (j.get("job_city"), j.get("job_state")) if x) or j.get("job_country", "")
             sal = ""
             if j.get("job_min_salary") and j.get("job_max_salary"):
