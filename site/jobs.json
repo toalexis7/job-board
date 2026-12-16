@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T13:37:32.000638+00:00",
+"updated": "2026-12-16T01:09:28.564541+00:00",
 "sources": [
 {
 "source": "Adzuna",
@@ -14,27 +14,27 @@
 {
 "source": "Company boards (Greenhouse/Lever/Ashby)",
 "status": "ok",
-"fetched": 12806
+"fetched": 12797
 },
 {
 "source": "Himalayas",
 "status": "ok",
-"fetched": 471
+"fetched": 472
 },
 {
 "source": "JSearch (LinkedIn/Indeed/ZipRecruiter/Glassdoor)",
 "status": "ok",
-"fetched": 15
+"fetched": 4
 },
 {
 "source": "Jobicy",
 "status": "ok",
-"fetched": 579
+"fetched": 586
 },
 {
 "source": "Remote OK",
 "status": "ok",
-"fetched": 144
+"fetched": 147
 },
 {
 "source": "Remotive",
@@ -44,26 +44,131 @@
 {
 "source": "We Work Remotely",
 "status": "ok",
-"fetched": 766
+"fetched": 767
 },
 {
 "source": "Workday (Nike, Columbia, Portland employers)",
 "status": "ok",
-"fetched": 298
+"fetched": 715
 },
 {
 "source": "Working Nomads",
 "status": "ok",
-"fetched": 39
+"fetched": 40
 },
 {
 "source": "Y Combinator",
 "status": "ok",
-"fetched": 119
+"fetched": 118
 }
 ],
-"count": 257,
+"count": 263,
 "jobs": [
+{
+"title": "Creative Strategist (m/w/d)",
+"company": "Alphapet Ventures GmbH",
+"location": "Munich · Remote",
+"url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/creative-strategist-munich-121024",
+"source": "Arbeitnow",
+"posted": "2026-12-15T19:30:37+00:00",
+"salary": "",
+"desc": "Werde Teil unseres Teams Festanstellung, unbefristet, Vollzeit, Remote in Deutschland oder vor Ort in München Vom Skript zum Napf: Dein Impact für gesunde Tiernahrung . Gute Ernährung für Hunde beginnt nicht im Regal. Sie beginnt mit einer Geschichte, die Menschen überzeugt. Genau diese Geschichten schreibst du. Als Creative Strategist bei AlphaPet verantwortest du die Ads für Wolfsblut, unsere größte Marke, und für weitere Marken unseres Portfolios. Deine Skripte erreichen Hundehalter:innen dort, wo sie entscheiden: auf Meta (Facebook & Instagram). Jede Hook, die funktioniert, bringt mehr Hun",
+"oregon": false,
+"remote": true,
+"category": "Marketing",
+"entry": false,
+"match": "Marketing",
+"id": "38ef3bf78f9a",
+"sources": [
+"Arbeitnow"
+],
+"first_seen": "2026-12-16T01:09:28.564541+00:00",
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
+},
+{
+"title": "Marketing Account Coordinator",
+"company": "Aimtal",
+"location": "Remote · United States",
+"url": "https://himalayas.app/companies/aimtal/jobs/marketing-account-coordinator?utm_source=api",
+"source": "Himalayas",
+"posted": "2026-12-15T16:47:23+00:00",
+"salary": "",
+"desc": "About Aimtal LLC Aimtal is a digital marketing agency headquartered in Boston, Massachusetts with a team and clients located throughout the world.",
+"oregon": false,
+"remote": true,
+"category": "Accounts & client services",
+"entry": true,
+"match": "Target title",
+"id": "7d447e9a31bd",
+"sources": [
+"Himalayas"
+],
+"first_seen": "2026-12-09T04:11:25.614052+00:00",
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
+},
+{
+"title": "Sales & Marketing Associate - Remote",
+"company": "Bezla.com LLC",
+"location": "Remote · United States",
+"url": "https://himalayas.app/companies/bezla-com-llc/jobs/sales-marketing-associate-remote?utm_source=api",
+"source": "Himalayas",
+"posted": "2026-12-15T16:46:19+00:00",
+"salary": "",
+"desc": "This is a remote position. ​You will work in teams to tackle the key strategic challenges Bezla clients face.",
+"oregon": false,
+"remote": true,
+"category": "Marketing",
+"entry": true,
+"match": "Target title",
+"id": "a48653df8497",
+"sources": [
+"Himalayas"
+],
+"first_seen": "2026-12-09T04:11:25.614052+00:00",
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
+},
+{
+"title": "Talent Brand Marketing & Events Specialist",
+"company": "ghSMART",
+"location": "Remote · USA",
+"url": "https://jobicy.com/jobs/169178-talent-brand-marketing-events-specialist",
+"source": "Jobicy",
+"posted": "2026-12-15T13:22:01+00:00",
+"salary": "",
+"desc": "Who We Are ghSMART is a premier leadership advisory firm trusted by CEOs, boards, and investors to solve their most critical leadership and talent decisions. For more than 30 years, we’ve partnered with many of the world’s most influential leaders and organizations to build winning leadership teams and amplify positive impact. Recognized for excellence, ghSMART…",
+"oregon": false,
+"remote": true,
+"category": "Brand",
+"entry": false,
+"match": "Marketing",
+"id": "8435034a854b",
+"sources": [
+"Jobicy"
+],
+"first_seen": "2026-12-16T01:09:28.564541+00:00",
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
+},
+{
+"title": "Community & Content Specialist",
+"company": "Dollar Shave Club",
+"location": "Remote · USA",
+"url": "https://jobicy.com/jobs/169132-community-content-specialist",
+"source": "Jobicy",
+"posted": "2026-12-15T11:35:54+00:00",
+"salary": "",
+"desc": "ABOUT TRULYTruly is a digitally native, mass-premium beauty brand built on gourmand scents, bold design, and a genuinelydevoted community. It reaches a shopper DSC could never reach under its own badge: she buys for the experience— scent, ritual, discovery — and she pays more for it.Truly grew up on TikTok Shop and Amazon with 100K+…",
+"oregon": false,
+"remote": true,
+"category": "Social & content",
+"entry": false,
+"match": "Marketing",
+"id": "89676d9e93a0",
+"sources": [
+"Jobicy"
+],
+"first_seen": "2026-12-16T01:09:28.564541+00:00",
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
+},
 {
 "title": "Events Coordinator",
 "company": "Cowboy Colostrum",
@@ -83,7 +188,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-15T13:37:32.000638+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Remote Marketing Associate",
@@ -104,7 +209,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-15T01:35:10.966430+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Volunteer Social Media & Content Coordinator",
@@ -125,7 +230,28 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-15T01:35:10.966430+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
+},
+{
+"title": "Marketing QA Specialist",
+"company": "ONE",
+"location": "Remote · US Only",
+"url": "https://remoteOK.com/remote-jobs/remote-marketing-qa-specialist-one-1138946",
+"source": "Remote OK",
+"posted": "2026-12-14T17:40:23+00:00",
+"salary": "$130,000–$150,000",
+"desc": "About OnePay OnePay is the consumer fintech trusted by millions of Americans to make money better. Our financial system is broken. High fees, low rates, and too few ways to actually grow your money. Weâre fixing it. And weâre moving fast. Weâre an all-in-one financial services platform that brings together banking, high-yield savings, credit cards, point-of-sale lending, investing, and crypto in one place. We also partner with employers, HCM providers, gig platforms, and others to deliver embedded financial services to millions of employees and frontline workers. Weâre backed by Walmar",
+"oregon": false,
+"remote": true,
+"category": "Marketing",
+"entry": false,
+"match": "Marketing",
+"id": "203193be32b5",
+"sources": [
+"Remote OK"
+],
+"first_seen": "2026-12-16T01:09:28.564541+00:00",
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media & Content Associate",
@@ -146,7 +272,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Strategist",
@@ -188,7 +314,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-14T13:54:20.810086+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Creative Strategist",
@@ -209,7 +335,7 @@
 "Jobicy"
 ],
 "first_seen": "2026-12-14T13:54:20.810086+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator at Gold Standard Herbs",
@@ -230,7 +356,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-14T13:54:20.810086+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Automotive Marketing Sales Associate",
@@ -251,7 +377,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-14T01:36:10.425129+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator",
@@ -272,7 +398,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Growth & Conversion Specialist | Middle-of-Funnel Marketer",
@@ -293,7 +419,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "R - Marketing Specialist",
@@ -314,7 +440,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Manager",
@@ -335,7 +461,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-14T01:36:10.425129+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Manager, AI Care",
@@ -356,7 +482,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-14T01:36:10.425129+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Events Coordinator",
@@ -377,7 +503,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-13T13:18:20.880146+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator, REVEAL",
@@ -398,7 +524,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-13T13:18:20.880146+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Senior Partnership Marketing Associate",
@@ -419,7 +545,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-13T13:18:20.880146+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Proposal Coordinator - Marketing Specialist II",
@@ -482,7 +608,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-13T01:41:51.923024+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Salesforce Marketing Cloud (SFMC) Email Specialist",
@@ -503,7 +629,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Manager, Assessment",
@@ -524,7 +650,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-12T13:16:47.663103+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Marketing Specialist",
@@ -545,7 +671,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-12T13:16:47.663103+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Specialist - Amazon US",
@@ -566,7 +692,7 @@
 "Jobicy"
 ],
 "first_seen": "2026-12-13T01:41:51.923024+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Manager",
@@ -587,7 +713,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-12T13:16:47.663103+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Client Marketing - Marketing Specialist, Email",
@@ -608,7 +734,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-12T13:16:47.663103+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Account Manager, Influencer Marketing",
@@ -629,7 +755,7 @@
 "Jobicy"
 ],
 "first_seen": "2026-12-12T13:16:47.663103+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Lifecycle Marketing Specialist",
@@ -650,7 +776,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-12T13:16:47.663103+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Specialist",
@@ -671,7 +797,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-12T13:16:47.663103+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Event Coordinator",
@@ -797,7 +923,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-12T13:16:47.663103+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Digital Marketing Specialist (US)",
@@ -818,7 +944,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-12T13:16:47.663103+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Content Writer (Contractor)",
@@ -839,7 +965,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-12T13:16:47.663103+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Strategic Account Coordinator - Business Communication Focus",
@@ -860,7 +986,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-12T13:16:47.663103+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Development Marketing & Stewardship Coordinator",
@@ -881,7 +1007,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-15T13:37:32.000638+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Retention Marketing Coordinator",
@@ -902,7 +1028,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-12T13:16:47.663103+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Community Partnership Coordinator (Program Analyst 1)",
@@ -986,7 +1112,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-11T13:34:23.130765+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Remote HubSpot Email & Content Marketing Specialist",
@@ -1070,7 +1196,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Jr. Social Media Manager - REMOTE",
@@ -1091,7 +1217,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-11T01:34:20.096878+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Partnership Marketing & Promotions Coordinator",
@@ -1196,7 +1322,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-10T13:46:19.322697+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Performance Marketing Specialist",
@@ -1427,7 +1553,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-10T01:37:08.072479+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Influencer Coordinator",
@@ -1448,7 +1574,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-10T01:37:08.072479+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "COLE402: Event Coordinator",
@@ -1469,7 +1595,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-10T01:37:08.072479+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Field Marketing Associate",
@@ -1490,7 +1616,7 @@
 "Remote OK"
 ],
 "first_seen": "2026-12-11T01:34:20.096878+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager - Spanish Language Content",
@@ -1512,7 +1638,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager",
@@ -1534,7 +1660,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Growth-Focused Social Media Strategist (Remote)",
@@ -1618,7 +1744,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Manager - Field Marketing",
@@ -1639,7 +1765,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Indegene: Project Material Coordinator (MLR Coordinator/Marketing Operations)",
@@ -1660,7 +1786,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Regional Marketing Associate | East or Central US | Remote",
@@ -1682,7 +1808,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Lifestyle Marketing Associate Account Director",
@@ -1703,7 +1829,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Event & Campaign Marketing Specialist",
@@ -1724,7 +1850,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Product Marketing Associate Manager - Commercial Content",
@@ -1745,7 +1871,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Field Marketing Associate",
@@ -1766,7 +1892,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Field Marketing - Associate Manager / Manager",
@@ -1787,7 +1913,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Remote B2B Event Marketing Specialist",
@@ -1871,7 +1997,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Listing Marketing Specialist - Virtual Assistant",
@@ -1892,7 +2018,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Travel and Event Coordinator",
@@ -1934,7 +2060,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Channel Marketing Specialist, Pro Marketing & Events",
@@ -1955,7 +2081,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator Marketing Remote United States",
@@ -1997,7 +2123,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Content Specialist - Remote US-Based",
@@ -2018,7 +2144,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Integrated Marketing Specialist",
@@ -2039,7 +2165,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Fashion Marketing Associate Account Director",
@@ -2060,7 +2186,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator",
@@ -2081,7 +2207,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager",
@@ -2102,7 +2228,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-10T01:37:08.072479+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Manager, Integrated Marketing",
@@ -2123,7 +2249,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "🥥Brand Voice and Community Coordinator - Job Code: 1785439604960",
@@ -2144,7 +2270,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Account Coordinator | Remote",
@@ -2165,7 +2291,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Partnerships & Outbound Growth Specialist",
@@ -2186,7 +2312,7 @@
 "We Work Remotely"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Account Coordinator",
@@ -2207,7 +2333,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "IDR Marketing Generalist",
@@ -2215,7 +2341,7 @@
 "location": "Portland, Oregon, United States of America",
 "url": "https://columbiasportswearcompany.wd5.myworkdayjobs.com/CSC_Careers/job/Portland-Oregon-United-States-of-America/IDR-Marketing-Generalist_R-027320-2",
 "source": "Company site",
-"posted": "2026-12-04T01:35:10.966430+00:00",
+"posted": "2026-12-04T01:09:28.564541+00:00",
 "salary": "",
 "desc": "",
 "oregon": true,
@@ -2228,7 +2354,7 @@
 "Company site"
 ],
 "first_seen": "2026-12-09T05:02:36.527946+00:00",
-"last_seen": "2026-12-15T01:35:10.966430+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager",
@@ -2249,7 +2375,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Specialist",
@@ -2291,7 +2417,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Tradeshow and Events Coordinator",
@@ -2312,7 +2438,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Jr Social Media Manager",
@@ -2333,7 +2459,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Product Marketing Specialist",
@@ -2354,7 +2480,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Event Specialist",
@@ -2375,7 +2501,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Remote Travel & Event Specialist",
@@ -2396,7 +2522,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager - Digital Marketing Company",
@@ -2417,7 +2543,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator",
@@ -2438,7 +2564,30 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
+},
+{
+"title": "Marketing Insights Analyst, Growth Marketing",
+"company": "Coinbase",
+"location": "Remote · US Only",
+"url": "https://remoteOK.com/remote-jobs/remote-marketing-insights-analyst-growth-marketing-coinbase-1138466",
+"source": "Remote OK",
+"posted": "2026-12-02T17:20:22+00:00",
+"salary": "",
+"desc": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isnât a place for complacency. Itâs a place to be pushed past your perceived limits and do the best work of your career. If youâre ready to build the future of finance with a championship team who refuse to settle for âgood enough,â you belong",
+"oregon": false,
+"remote": true,
+"category": "Marketing",
+"entry": false,
+"match": "Marketing",
+"id": "79956ae2ead4",
+"sources": [
+"Remote OK",
+"We Work Remotely",
+"Greenhouse"
+],
+"first_seen": "2026-12-09T04:11:25.614052+00:00",
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Ecommerce Marketing Operations Associate",
@@ -2459,7 +2608,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Talent Coordinator",
@@ -2480,7 +2629,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Society Marketing Manager",
@@ -2501,7 +2650,7 @@
 "Remote OK"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "LN Concerts, Regional Marketing Coordinator",
@@ -2522,7 +2671,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing & Communications Coordinator",
@@ -2543,7 +2692,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Project Coordinator - (100% remote Worldwide - LATAM timezone)",
@@ -2564,7 +2713,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Digital Marketing Specialist",
@@ -2585,30 +2734,7 @@
 "We Work Remotely"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
-},
-{
-"title": "Marketing Insights Analyst, Growth Marketing",
-"company": "Coinbase",
-"location": "Remote - USA",
-"url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913",
-"source": "Greenhouse",
-"posted": "2026-12-01T21:05:13+00:00",
-"salary": "",
-"desc": "",
-"oregon": false,
-"remote": true,
-"category": "Marketing",
-"entry": false,
-"match": "Marketing",
-"id": "79956ae2ead4",
-"sources": [
-"Greenhouse",
-"Remote OK",
-"We Work Remotely"
-],
-"first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing and Growth Associate",
@@ -2629,7 +2755,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Community Engagement Specialist",
@@ -2650,7 +2776,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "We are Looking for Social Media Manager",
@@ -2671,7 +2797,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social media manager",
@@ -2692,7 +2818,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager",
@@ -2713,7 +2839,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager",
@@ -2734,7 +2860,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager",
@@ -2755,7 +2881,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Coordinator",
@@ -2776,7 +2902,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Manager – Pressure & Force Portfolio",
@@ -2797,7 +2923,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Industry Marketing Specialist",
@@ -2818,7 +2944,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Senior Proposal Marketing Associate, Power & Energy",
@@ -2860,7 +2986,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Coordinator",
@@ -2881,7 +3007,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Field Marketing Specialist I",
@@ -2902,7 +3028,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Lifecycle Marketing Specialist",
@@ -2923,7 +3049,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Digital Communications Associate",
@@ -2944,7 +3070,7 @@
 "We Work Remotely"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator",
@@ -2965,7 +3091,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Content Marketing Specialist",
@@ -2986,7 +3112,7 @@
 "We Work Remotely"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Email Marketing Coordinator",
@@ -3007,7 +3133,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "SEO and Content Marketing Strategist - Contract",
@@ -3028,7 +3154,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Content Specialist - Bilingual French / English - Remote in US",
@@ -3049,7 +3175,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager",
@@ -3070,7 +3196,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Marketing Assistant",
@@ -3091,7 +3217,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Account Coordinator (On-Call Temp)",
@@ -3112,7 +3238,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Content Creator and Social Media Manager (Contract)",
@@ -3133,7 +3259,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-15T13:37:32.000638+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Influencer Marketing Coordinator",
@@ -3154,7 +3280,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Content Coordinator (PT) - Remote",
@@ -3175,7 +3301,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Content Marketing Coordinator",
@@ -3196,7 +3322,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager - Rebel Girls",
@@ -3217,7 +3343,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager, Independent Contractor",
@@ -3238,7 +3364,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Manager",
@@ -3259,7 +3385,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager",
@@ -3280,7 +3406,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-10T13:46:19.322697+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator (LATAM/APAC)",
@@ -3301,7 +3427,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Content Marketing Specialist",
@@ -3322,7 +3448,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator",
@@ -3343,7 +3469,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Client Services Coordinator - Credit Union",
@@ -3364,7 +3490,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Project Coordinator",
@@ -3385,7 +3511,29 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
+},
+{
+"title": "Integrated Campaign Strategist",
+"company": "Dropbox",
+"location": "Remote · Anywhere in the World",
+"url": "https://weworkremotely.com/remote-jobs/dropbox-integrated-campaign-strategist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-sales-and-marketing-jobs",
+"source": "We Work Remotely",
+"posted": "2026-11-26T06:02:20+00:00",
+"salary": "",
+"desc": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7039/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote - US: Select locations </p> <h2 class=\"p1\"><span class=\"s1\">Role Description</span></h2> <p><span class=\" author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90za3wz122zz77zjz88zx7z66zz78zz69zbz70znpvz79z6z87z9z90zxz81zz76zz68z9z72zz71zz70zi\">Dropbox is hiring an Integrated Campaign Strategist to architect and orchestrate</span><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotvejqz71zz89zgz122zz76zp18az83zz72zz122",
+"oregon": false,
+"remote": true,
+"category": "Marketing",
+"entry": false,
+"match": "Marketing",
+"id": "7a834820217c",
+"sources": [
+"We Work Remotely",
+"Greenhouse"
+],
+"first_seen": "2026-12-16T01:09:28.564541+00:00",
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator - Ai4",
@@ -3406,7 +3554,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Temporary Social Media Coordinator, Delish",
@@ -3427,7 +3575,28 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
+},
+{
+"title": "Partnerships Marketing & Events Associate",
+"company": "Ethos",
+"location": "Remote · United States",
+"url": "https://himalayas.app/companies/ethos/jobs/partnerships-marketing-events-associate?utm_source=api",
+"source": "Himalayas",
+"posted": "2026-11-25T20:55:26+00:00",
+"salary": "$69,000–$122,000",
+"desc": "About Ethos Ethos (Nasdaq: $LIFE) is a leading life insurance technology company on a mission to protect families by democratizing access to life insurance and empowering agents at scale.",
+"oregon": false,
+"remote": true,
+"category": "Events & experiential",
+"entry": true,
+"match": "Marketing",
+"id": "dcefa51ada6a",
+"sources": [
+"Himalayas"
+],
+"first_seen": "2026-12-16T01:09:28.564541+00:00",
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Senior Marketing Associate",
@@ -3448,7 +3617,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager",
@@ -3469,7 +3638,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Specialist",
@@ -3490,7 +3659,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Brand Partnership Associate - esports, Gaming & Internet Culture",
@@ -3532,7 +3701,7 @@
 "Greenhouse"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Growth Associate",
@@ -3553,7 +3722,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager",
@@ -3574,7 +3743,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Content Creator (Volunteer/Remote)",
@@ -3595,7 +3764,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager — AI Content",
@@ -3616,7 +3785,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Trade Show & Events Coordinator",
@@ -3658,7 +3827,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-13T01:41:51.923024+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Account Coordinator",
@@ -3679,7 +3848,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Coordinator",
@@ -3700,7 +3869,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager (Part-Time)",
@@ -3721,7 +3890,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "PPC Marketing Specialist (Remote)",
@@ -3742,7 +3911,7 @@
 "We Work Remotely"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "ESN Event Strategist - Independent Contractor",
@@ -3763,7 +3932,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator",
@@ -3784,7 +3953,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Marketing Associate",
@@ -3805,7 +3974,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Associate",
@@ -3847,7 +4016,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "AI-Native Marketing Coordinator",
@@ -3868,7 +4037,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-10T13:46:19.322697+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Growth Marketing Specialist",
@@ -3889,7 +4058,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Manager - Vault CRM Suite",
@@ -3910,49 +4079,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
-},
-{
-"title": "Sales & Marketing Associate - Remote",
-"company": "Bezla.com LLC",
-"location": "Remote · United States",
-"url": "https://himalayas.app/companies/bezla-com-llc/jobs/sales-marketing-associate-remote?utm_source=api",
-"source": "Himalayas",
-"posted": "2026-11-19T17:23:39+00:00",
-"salary": "",
-"desc": "This is a remote position. ​You will work in teams to tackle the key strategic challenges Bezla clients face.",
-"oregon": false,
-"remote": true,
-"category": "Marketing",
-"entry": true,
-"match": "Target title",
-"id": "a48653df8497",
-"sources": [
-"Himalayas"
-],
-"first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-14T13:54:20.810086+00:00"
-},
-{
-"title": "Marketing Account Coordinator",
-"company": "Aimtal",
-"location": "Remote · United States",
-"url": "https://himalayas.app/companies/aimtal/jobs/marketing-account-coordinator?utm_source=api",
-"source": "Himalayas",
-"posted": "2026-11-19T17:22:19+00:00",
-"salary": "",
-"desc": "About Aimtal LLC Aimtal is a digital marketing agency headquartered in Boston, Massachusetts with a team and clients located throughout the world.",
-"oregon": false,
-"remote": true,
-"category": "Accounts & client services",
-"entry": true,
-"match": "Target title",
-"id": "7d447e9a31bd",
-"sources": [
-"Himalayas"
-],
-"first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T01:35:10.966430+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "SkillBidge - Social Media Coordinator - BufferSprings",
@@ -3973,7 +4100,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Digital Marketing Specialist",
@@ -3994,7 +4121,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing and Community Specialist",
@@ -4015,7 +4142,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Local Marketing Specialist - Remote Job",
@@ -4036,7 +4163,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager",
@@ -4057,7 +4184,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "COLE401: Social Media Coordinator/Moderator",
@@ -4078,7 +4205,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Content Marketing Strategist - SEO Emphasis - Remote",
@@ -4099,7 +4226,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Manager - LO\\S",
@@ -4120,7 +4247,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Curriculum Marketing Operations Coordinator",
@@ -4141,7 +4268,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager / Content Strategist",
@@ -4162,7 +4289,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Content Marketing Specialist",
@@ -4183,7 +4310,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Community Marketing Associate",
@@ -4204,7 +4331,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Coordinator Intern",
@@ -4225,7 +4352,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator & Digital Marketing Specialist",
@@ -4246,7 +4373,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager",
@@ -4267,7 +4394,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Real Estate Social Media Manager / Admin Virtual Assistant",
@@ -4288,7 +4415,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Content Marketing Specialist",
@@ -4309,7 +4436,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager",
@@ -4330,7 +4457,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Entry Level Growth Management Professional",
@@ -4351,7 +4478,7 @@
 "We Work Remotely"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator (PoP Sells)",
@@ -4372,7 +4499,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing & Social Media Assistant",
@@ -4393,7 +4520,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Remote Sports Events Coordinator",
@@ -4414,7 +4541,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Content Creator (UGC/Pizza industry)",
@@ -4435,7 +4562,7 @@
 "We Work Remotely"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Manager",
@@ -4456,7 +4583,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager, Platform",
@@ -4519,7 +4646,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Specialist",
@@ -4540,7 +4667,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Manager",
@@ -4561,7 +4688,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Volunteer: Social Media Coordinator (Seasonal)",
@@ -4582,7 +4709,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Assistant",
@@ -4603,7 +4730,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager",
@@ -4624,7 +4751,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Digital Marketing Associate",
@@ -4645,7 +4772,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator",
@@ -4666,7 +4793,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Manager",
@@ -4687,7 +4814,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "B2B Sales Associate at Growth Marketing Agency",
@@ -4708,7 +4835,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator",
@@ -4729,7 +4856,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Healthcare Marketing Coordinator & Executive Support - Remote",
@@ -4771,7 +4898,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Manager",
@@ -4792,7 +4919,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Manager",
@@ -4813,7 +4940,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Manager, New Grad",
@@ -4834,7 +4961,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Performance Marketing Specialist / Paid Ads Specialist",
@@ -4855,7 +4982,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Client Onboarding & Events Coordinator",
@@ -4876,7 +5003,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Meeting and Event Coordinator",
@@ -4897,7 +5024,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Campaigns and Programs Associate",
@@ -4918,7 +5045,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Specialist",
@@ -4939,7 +5066,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Junior Product Marketing Specialist",
@@ -4960,7 +5087,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-11T01:34:20.096878+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Associate Product Marketing Manager, New Grad",
@@ -4981,7 +5108,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Product Marketing Associate, Clinical & Pharmacy Platform",
@@ -5002,7 +5129,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Content Marketing Specialist",
@@ -5023,7 +5150,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Associate - Digital & Social Media (Test)",
@@ -5044,7 +5171,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Coordinator",
@@ -5065,7 +5192,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Content Associate",
@@ -5086,7 +5213,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Operations Implementation Associate",
@@ -5107,7 +5234,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "US Sales & Marketing Operations Coordinator (WFH) | ZR_1420_JOB",
@@ -5128,7 +5255,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Content Coordinator, MagicCon Event",
@@ -5149,7 +5276,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Remote Client Services Coordinator",
@@ -5170,7 +5297,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Client Services Coordinator ( WFH)",
@@ -5191,7 +5318,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Specialist",
@@ -5212,7 +5339,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "MKTG101: Marketing & Communications Associate",
@@ -5233,7 +5360,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Performance Marketing Specialist",
@@ -5254,7 +5381,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Briefing Content Strategist",
@@ -5275,7 +5402,7 @@
 "Greenhouse"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Account Coordinator",
@@ -5296,7 +5423,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Creative Marketing Project Coordinator",
@@ -5317,7 +5444,7 @@
 "We Work Remotely"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager for X",
@@ -5338,7 +5465,7 @@
 "We Work Remotely"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Communications Generalist",
@@ -5359,7 +5486,7 @@
 "Greenhouse"
 ],
 "first_seen": "2026-12-09T05:02:36.527946+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Social Media Manager & Content Specialist",
@@ -5380,7 +5507,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "SEO & Digital Marketing Specialist",
@@ -5422,7 +5549,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Marketing Specialist",
@@ -5443,7 +5570,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 },
 {
 "title": "Remote Travel Marketing Specialist",
@@ -5464,7 +5591,7 @@
 "Himalayas"
 ],
 "first_seen": "2026-12-09T04:11:25.614052+00:00",
-"last_seen": "2026-12-15T13:37:32.000638+00:00"
+"last_seen": "2026-12-16T01:09:28.564541+00:00"
 }
 ]
 }
